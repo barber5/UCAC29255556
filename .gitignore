@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/gaia_dr4_official/
+data/tess/
+data/external/
+results/
+zenodo_v5/
+zenodo_ref/
+paper/
+package/
+*.npz
+*.parquet
+*.fits
